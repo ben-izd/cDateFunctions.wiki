@@ -42,3 +42,15 @@ cDateList[{2021, 2, -1}]
 
 (* Out: {2021, 1, 30, 0, 0, 0.} *)
 ```
+Convert from other calendars to `"Gregorian"`:
+```
+cDateList[DateObject[{1404, 1, 1}, CalendarType -> "ArithmeticPersian"]]
+
+(* Out: {2025, 3, 20, 0, 0, 0.} *)
+```
+Convert from other calendars to `"Gregorian"` with custom `Method`:
+```
+cDateList[DateObject[{1404, 1, 1}, CalendarType -> "ArithmeticPersian"], Method -> "Cycle-2820-2"]
+
+(* Out: {2025, 3, 21, 0, 0, 0.} *)
+```
