@@ -1,7 +1,7 @@
 Normal Functions (Pure Wolfram-Language):
 * [[cCalendarView]]
-* [[cHolidayName]]
 * [[cCalendarMultipleView]]
+* [[cHolidayName]]
 
 Low-Level Functions (via `LibraryLink`):
 
