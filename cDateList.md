@@ -1,4 +1,4 @@
-### Equivalent to Wolfram-Language `DateList`
+
 
 The output of `DateList` is always a list of six elements (either 5 integers + 1 real or 6 integers).
 
